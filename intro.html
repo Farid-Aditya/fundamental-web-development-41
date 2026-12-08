@@ -1,0 +1,19 @@
+<script>
+  const masukanAngka1 = prompt("masukan angka pertama");
+  const masukanAngka2 = prompt("masukan angka kedua");
+  const operator = prompt ("masukan operator (+,-,*,/):");
+  const angka1 = Number(masukanAngka1);
+  const angka2 = Number(masukanAngka2);
+  let hasil;
+if (operator == "+") {
+  hasil = angka1 + angka2;
+}else if(operator == "-") {
+  hasil = angka1 - angka2;
+}else if(operator == "*") {
+  hasil = angka1*angka2;
+}else if(operator == "/") {
+  hasil = angka1 / angka2
+}else {"operator tidak valid"}
+
+  alert(hasil);
+</script>

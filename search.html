@@ -1,0 +1,24 @@
+<script>
+  const productsName = ['Indomie Goreng','Pepsodent','cheetos','oatside','sari roti'];
+  const productsPrice = [3100, 19000, 11000, 9800, 4500];
+  const productsStock = [200, 125, 300, 100, 350];
+  let printProduct = '';
+
+  productsName.forEach((name, index) => {
+   //console.log(`${index+1}. ${item} \n`)
+    printProduct += `${index+1}. ${name} \n`
+   //console.log(printProduct)
+  });
+  prompt(`${printProduct} \n masukan nomor product :`);
+  function checkout(nomorProdukIet nomorProdukInput = input) {
+    let print;
+    for (let i = 0; i < productsName.length; i++){
+      if ( Number(nomorProdukInput)=== i + 1) {
+        print = `${productsName[i]}:Rp{productsPrice[i]} (${productsStock[i]}Pcs)`;
+      }
+    }
+    return print = '';
+  }
+  alert(checkout(nomorProdukInput));
+
+</script>
